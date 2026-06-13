@@ -1,0 +1,6 @@
+{
+  "name": "Durvesh Catering",
+  "description": "World-class luxury catering and exquisite event management services for premium weddings, corporate affairs, and elite private gatherings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-burgundy-950: #1b0307;
+  --color-burgundy-900: #2c050b;
+  --color-burgundy-800: #420811;
+  --color-burgundy-700: #570a16;
+  --color-burgundy-600: #680f1c;
+  --color-burgundy-500: #801826;
+  --color-burgundy-400: #992938;
+
+  --color-gold-950: #1f1404;
+  --color-gold-900: #3c2707;
+  --color-gold-800: #5c3e0b;
+  --color-gold-700: #805710;
+  --color-gold-600: #a37217;
+  --color-gold-500: #c58e1d;
+  --color-gold-400: #deb04c;
+  --color-gold-300: #ecc676;
+  --color-gold-200: #f4daa0;
+  --color-gold-100: #f9ecc8;
+  --color-gold-50: #fdf7e7;
+  
+  --color-brand-gold: #c58e1d;
+  --color-brand-gold-dark: #a37217;
+  --color-brand-burgundy: #570a16;
+  --color-brand-ivory: #FCFAF2;
+  --color-brand-cream: #F7F3ED;
+  --color-brand-charcoal: #151515;
+  --color-brand-dark: #0D0D0D;
+
+  --font-serif: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+/* Custom CSS Scrollbar and selections */
+::selection {
+  background-color: #570a16; /* burgundy_700 */
+  color: #FCFAF2; /* ivory */
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #151515;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c58e1d; /* gold */
+  border: 1px solid #151515;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a37217;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #FCFAF2;
+  color: #151515;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Elegant gold line highlight animation */
+.gold-draw-line {
+  position: relative;
+}
+.gold-draw-line::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background-color: #c58e1d;
+  transition: width 0.3s ease;
+}
+.gold-draw-line:hover::after {
+  width: 100%;
+}
+
+/* Custom fade classes if needed */
+.parallax-bg {
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
